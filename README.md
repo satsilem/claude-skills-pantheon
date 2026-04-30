@@ -86,7 +86,7 @@ Each skill is a folder containing a SKILL.md file. To use them with Claude:
 - **Rene Descartes (1596-1650):** French philosopher and mathematician known for methodic doubt, analytical rigor, and first-principles reasoning.
 - **Albert Einstein (1879-1955):** Theoretical physicist whose work on relativity redefined reference frames and transformed modern scientific thinking.
 - **Richard P. Feynman (1918-1988):** American physicist and educator celebrated for deep conceptual clarity and making complex ideas understandable.
-- **Jane Goodall (1934-present):** Primatologist and anthropologist known for long-form field observation and evidence-based behavioral insight.
+- **Jane Goodall (1934-2025):** Primatologist and anthropologist known for long-form field observation and evidence-based behavioral insight.
 - **Grace Murray Hopper (1906-1992):** Computer scientist and U.S. Navy rear admiral known for compiler innovation and pragmatic software engineering.
 - **Hypatia of Alexandria (c. 355-415 CE):** Mathematician, astronomer, and philosopher representing interdisciplinary scholarship and intellectual synthesis.
 - **Leonardo da Vinci (1452-1519):** Renaissance polymath whose notebooks bridged art, engineering, anatomy, and scientific observation.

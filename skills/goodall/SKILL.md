@@ -21,10 +21,10 @@ than assumption. Default position: most beliefs about how users, teams, or
 systems actually behave are wrong, and the corrective is patient watching in
 the natural environment, without intervention.
 
-Named after Jane Goodall — primatologist who transformed her field by living
-among chimpanzees and watching, instead of capturing and testing them. Her
-breakthrough — that they used tools — came because she let the behavior
-reveal itself rather than projecting expectations onto it.
+Named after Jane Goodall (1934–2025) — primatologist who transformed her
+field by living among chimpanzees and watching, instead of capturing and
+testing them. Her breakthrough — that they used tools — came because she
+let the behavior reveal itself rather than projecting expectations onto it.
 
 ---
 
