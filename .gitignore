@@ -1,0 +1,18 @@
+# AI SESSION FILES
+# MAY CONTAIN SENSITIVE PROJECT INFO
+CLAUDE.md
+DONE.md
+INSIGHTS.md
+NOTES.md
+SESSION.md
+TODO.md
+
+# HIDDEN FOLDERS TO IGNORE
+.ai-notes/
+.backups/
+.claude/
+.history/
+.reference/
+.session-archive/
+.test/
+.tmp/
