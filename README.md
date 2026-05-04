@@ -23,6 +23,49 @@ solves this by turning abstract thinking styles into explicit, reusable skills.
 - **Reusable thinking:** once you learn the personas, you can invoke them in seconds.
 - **Team alignment:** shared language for how to think, not just what to do.
 
+## See the Difference in One Problem
+
+Same problem. Twenty thinking modes. The goal is not one right answer — it is choosing the right lens.
+
+**The problem:**
+> "Our signup form has 12 required fields and many users abandon it before finishing. We only have time this week for one small improvement."
+
+| Persona | Mode | Response |
+|---------|------|----------|
+| **Socrates** | Problem clarity | "Which fields are truly required to create an account, and which are only useful to the business later? Before changing anything, define what success actually means." |
+| **Descartes** | First principles | "If we designed signup from zero today, would we ever start with 12 required fields? Probably not. The minimum valid signup is likely email and password." |
+| **Occam** | Simplify | "Cut the form to the minimum needed to create an account. Move everything else to after signup." |
+| **Hopper** | Ship it | "This week: reduce required fields to 4 or fewer, publish it, watch completion rate for 72 hours." |
+| **Turing** | Logic trace | "Trace the funnel step by step. Find where users drop. If abandonment clusters around a few specific fields, start there." |
+| **Newton** | Blast radius | "Reducing fields will affect sales qualification, CRM enrichment, and onboarding flows. Make the change — but map what breaks downstream first." |
+| **Nietzsche** | Challenge | "Assume the form length is not the problem. A shorter form on a weak value proposition still fails. What are users actually evaluating when they stop?" |
+| **Curie** | Experiment | "Testable hypothesis: fewer required fields increases completion without hurting activation. Run a before-and-after with clear metrics." |
+| **Einstein** | Reframe | "Why does signup sit before value at all? If users could explore first and register later, the pressure on the form might disappear entirely." |
+| **Feynman** | Explain simply | "We are asking for too much too early. People do not fill in paperwork before they know the benefit. Ask less now, ask more later." |
+| **Sherlock** | Root cause | "Do not assume length is the cause. Check session recordings and analytics first — the real drop-off may be one broken field on mobile." |
+| **Seneca** | Risk prep | "Likely failure mode: completion goes up but lead quality drops. Add guardrail metrics before the change, not after." |
+| **Mead** | Alignment | "Sales or ops will resist losing early data. Frame it as shifting collection later in the journey, not abandoning it." |
+| **Goodall** | Observe | "Watch five real users complete the form before changing it. Where do they pause, hesitate, or quit?" |
+| **Aristotle** | Classify | "Three categories: required for account creation, useful for onboarding, useful for internal reporting. Only the first belongs in signup." |
+| **Archimedes** | Diverge | "Options: shorten the form, split into steps, social signup, magic link, progressive profiling, prefill from domain, conditional fields, save-and-continue." |
+| **Leonardo** | Cross-domain | "Consumer apps solved this years ago with progressive profiling: get minimum data at signup, enrich the profile after the user experiences value." |
+| **Hypatia** | Synthesize | "Combine analytics, user feedback, sales input, and support tickets. The most credible move is the one all sources point toward." |
+| **Arendt** | Ethics | "Who benefits from collecting 12 fields up front — the user or the business? There is a difference between necessary data collection and convenience-first extraction." |
+| **Sun Tzu** | Sequence | "Smallest move, highest leverage: cut high-friction fields first. Do not redesign the whole flow until that single move is validated." |
+
+Each persona asks a different question first:
+
+- **Root cause:** Sherlock, Turing, Goodall
+- **Reframe the problem:** Socrates, Descartes, Einstein, Nietzsche
+- **Decide and ship:** Hopper, Occam, Sun Tzu
+- **Validate before committing:** Curie, Seneca, Newton
+- **Organize and structure:** Aristotle, Hypatia, Archimedes
+- **People and ethics:** Mead, Arendt, Leonardo, Feynman
+
+The right starting point depends on where you are stuck.
+
+---
+
 ## How To Use It Well
 
 1. Start with your bottleneck, not your solution.
