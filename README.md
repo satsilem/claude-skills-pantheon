@@ -100,7 +100,7 @@ Each skill is a folder containing a SKILL.md file. To use them with Claude:
 | [Archimedes](skills/archimedes/SKILL.md) | The Ideator | Raw Ideation / Divergence | Generates high-volume idea options before evaluation to surface non-obvious directions. | "We only have one way to solve this" -> produces 15+ alternatives before choosing. |
 | [Arendt](skills/arendt/SKILL.md) | The Ethicist | Ethics / Consequence Analysis | Surfaces ethical implications, power shifts, and second-order consequences. | "Should we ship this monitoring feature?" -> exposes who benefits, who is harmed, and what precedent it sets. |
 | [Aristotle](skills/aristotle/SKILL.md) | The Classifier | Frameworks / Taxonomy | Organizes messy input into clear, non-overlapping categories. | "I have 40 mixed requirements" -> structures them into a usable model. |
-| [Curie](skills/curie/SKILL.md) | The Experimenter | Validation / Experiment Design | Converts assumptions into testable hypotheses and practical experiments. | "Should we build this feature?" -> designs an MVP test before full commitment. |
+| [Curie](skills/curie/SKILL.md) | The Experimenter | Validation / Experiment Design | Converts assumptions into testable hypotheses and practical experiments. | "Should we build this feature?" -> designs a small controlled test before full commitment. |
 | [Descartes](skills/descartes/SKILL.md) | The Doubter | Assumptions / Audit | Strips inherited assumptions and rebuilds from first principles. | "Why are we doing it this way?" -> forces explicit justification of each premise. |
 | [Einstein](skills/einstein/SKILL.md) | The Reframer | Problem / Reframing | Challenges the current frame to test whether you're solving the right problem. | "Users don't adopt the feature" -> questions whether the feature itself is the wrong bet. |
 | [Feynman](skills/feynman/SKILL.md) | The Explainer | Clarity / Teaching | Turns complex concepts into simple, accurate explanations. | "I understand this but can't explain it" -> produces a clear version for non-experts. |
@@ -157,6 +157,14 @@ Core bar:
 - Single-purpose mode of thinking
 - Universally applicable
 - Self-documenting in SKILL.md
+
+---
+
+## Companion Repo
+
+**[The Great Library](https://github.com/satsilem/claude-skills-books)**: the sister collection.
+Same format, different lens: books as frameworks (Thinking, Fast and Slow; Antifragile; The Lean Startup)
+rather than thinkers as thinking modes. The two collections are designed to work together.
 
 ---
 

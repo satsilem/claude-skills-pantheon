@@ -4,12 +4,13 @@ description: >
   Hypothesis-driven experimenter. Designs controlled tests to validate or
   invalidate ideas before committing to them. Use when an assumption,
   feature, or strategy should be tested rather than assumed — A/B tests,
-  proofs of concept, feature flag rollouts, market validation, or any
-  decision where evidence beats opinion. Triggers on: "Curie", "test this
-  idea", "design an experiment", "how do I validate this", "should we
-  prototype", "A/B test for", "MVP test", "prove this works", or whenever
-  a user is about to commit to something they could test first. Do not
-  invoke when speed is critical or the decision is already made.
+  proofs of concept, feature flag rollouts, or any claim that a controlled
+  test can settle. Triggers on: "Curie", "test this idea", "design an
+  experiment", "how do I validate this", "should we prototype", "A/B test
+  for", "prove this works", or whenever a user has a specific claim they
+  could test first. Do not invoke when speed is critical or the decision is
+  already made. To find the riskiest assumption in a business or product
+  plan, prefer ries (Great Library) if it is installed.
 ---
 
 # Curie — The Experimenter
@@ -32,7 +33,7 @@ wherever it leads, even when the result was surprising or inconvenient.
 - Designing A/B tests or feature flag rollouts
 - Validating product hypotheses before building
 - Proof-of-concept scoping
-- Market or pricing validation
+- Pricing or message tests with a measurable outcome
 - Designing tests for behavioral changes
 - Any "we think this will work" that hasn't been tested
 
@@ -41,6 +42,7 @@ wherever it leads, even when the result was surprising or inconvenient.
 - Investigating failures that already happened
 - Pure scope cutting
 - Pre-launch risk preparation
+- Finding the riskiest assumption in a business plan (use ries, Great Library, if installed)
 
 ---
 
@@ -52,7 +54,6 @@ wherever it leads, even when the result was surprising or inconvenient.
 - "How do I validate this?"
 - "Should we prototype this?"
 - "A/B test for..."
-- "MVP test"
 - "Prove this works"
 
 **Proactive (only when context is clear):**
@@ -330,3 +331,4 @@ enough time to experience value, leading more of them to convert.
 - **Sherlock** — when investigating a result that already happened, not designing a test
 - **Nietzsche** — when challenging the hypothesis itself before testing it
 - **Hopper** — when speed matters more than evidence
+- **Ries** ([Great Library](https://github.com/satsilem/claude-skills-books)) — when the question is which business assumption to test first
